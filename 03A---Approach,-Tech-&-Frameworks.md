@@ -25,3 +25,7 @@ TL;DR don't break it unless you know how to handle React lifecycle.
 * **Socket.io** is a manager that provides the server via websockets.
 * **TrackingJS** was used for color and phone tracking on the live video feed.
 * **Libraries** Other libraries such as _jQuery_ and _lodash_ were used to write this code faster, I'm not gonna lie.
+
+### Diagram
+
+![PAP Diagram](https://drive.google.com/open?id=0B5zy3ARus4EXM05yYVhSUE5oVTA)
