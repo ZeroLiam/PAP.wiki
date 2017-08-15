@@ -15,7 +15,7 @@ Remember that you shouldn't mess with the lifecycle? Well, PROTIP: If you're mak
 > "Comply with React's Lifecycle and your life will be better too" - Inner voice in my head
 ### More on React's Lifecycle
 
-[React's Lifecycle on TutorialsP Point](https://www.tutorialspoint.com/reactjs/reactjs_component_life_cycle.htm). To me this is the best guide.
+[React's Lifecycle on Tutorials Point](https://www.tutorialspoint.com/reactjs/reactjs_component_life_cycle.htm). To me this is the best guide.
 
 ## Camera Tracker
 
