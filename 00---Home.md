@@ -7,7 +7,8 @@ Started in the `Summer Semester 2017` at `Bauhaus University` for the `Mobile In
 ### Resources:
 * [Description - Phone As Pixel Web SS17](https://github.com/ZeroLiam/PAP/wiki/01---Phone-As-Pixel-Web---SS17)
 * [Challenge](https://github.com/ZeroLiam/PAP/wiki/02--Challenge)
-* [Approach, Tech & Frameworks](https://github.com/ZeroLiam/PAP/wiki/03---Approach,-Tech-&-Frameworks)
+* [Approach, Tech & Frameworks](https://github.com/ZeroLiam/PAP/wiki/03A---Approach,-Tech-&-Frameworks)
+* [Installation](https://github.com/ZeroLiam/PAP/wiki/03B---Installation)
 * [Server](https://github.com/ZeroLiam/PAP/wiki/04---Server)
 * [Client (Devices)](https://github.com/ZeroLiam/PAP/wiki/05---Client-(Devices))
 * [Camera Manager](https://github.com/ZeroLiam/PAP/wiki/06---Camera-Manager)
