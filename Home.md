@@ -3,7 +3,7 @@
 ## PAP - Phone As Pixel
 By Liselot Ramirez. My own implementation for the Phone-as-Pixel project.
 Started in the `Summer Semester 2017` at `Bauhaus University` for the `Mobile Information Systems` class.
-
+---
 ### Resources:
 * [Description - Phone As Pixel Web SS17](https://github.com/ZeroLiam/PAP/wiki/01---Phone-As-Pixel-Web---SS17)
 * [Challenge](https://github.com/ZeroLiam/PAP/wiki/02--Challenge)
