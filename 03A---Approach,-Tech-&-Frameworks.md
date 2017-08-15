@@ -29,3 +29,4 @@ TL;DR don't break it unless you know how to handle React lifecycle.
 ### Diagram
 
 ![PAP Diagram](https://drive.google.com/open?id=0B5zy3ARus4EXM05yYVhSUE5oVTA)
+In case the image doesn't show, here's the link to the diagram: [PAP Diagram](https://drive.google.com/open?id=0B5zy3ARus4EXM05yYVhSUE5oVTA)
