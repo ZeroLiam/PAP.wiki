@@ -14,3 +14,4 @@ Started in the `Summer Semester 2017` at `Bauhaus University` for the `Mobile In
 * [Camera Manager](https://github.com/ZeroLiam/PAP/wiki/06---Camera-Manager)
 * [Recommendations, Notes, Limitations](https://github.com/ZeroLiam/PAP/wiki/07----Recommendations,-Notes,-Limitations)
 * [Conclusion](https://github.com/ZeroLiam/PAP/wiki/08---Conclusion)
+* [References](https://github.com/ZeroLiam/PAP/wiki/09---References)
