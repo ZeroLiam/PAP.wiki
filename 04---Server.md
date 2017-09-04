@@ -3,6 +3,8 @@
 
 The server needs `express`, `http`, and `socket.io` modules for starters. It also has a `config` object with the host, port, and protocol needed to assemble the connection.
 
+## REMEMBER TO CHANGE THE `host` ON THE CONFIG OBJECT TO SEE THIS PROJECT/SERVER RUNNING!
+
 Variables for objects are needed for the camera, another from devices/clients, and a test image url just in case the url uploaded fails.
 
 The server also generates a random color and sends it to the client once it's connected. TrackingJS also provides a way to register a new color, something that I tried to implement but that's another beast to tame, and I was using my time to make the alignment work. Feel free to extend this feature.
