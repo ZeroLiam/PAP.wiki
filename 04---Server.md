@@ -4,6 +4,15 @@
 The server needs `express`, `http`, and `socket.io` modules for starters. It also has a `config` object with the host, port, and protocol needed to assemble the connection.
 
 ## REMEMBER TO CHANGE THE `host` ON THE CONFIG OBJECT TO SEE THIS PROJECT/SERVER RUNNING!
+For example, on `src/lib/config.js` and in the `config` object of the server, have the following setup:
+
+```@javascript
+const config = {
+    host: 'your.machine.ipaddress.here',
+    port: '3001', //or any port you want
+    protocol: 'echo-protocol'//to receive/send strings, objects, json, etc
+}
+```
 
 Variables for objects are needed for the camera, another from devices/clients, and a test image url just in case the url uploaded fails.
 
